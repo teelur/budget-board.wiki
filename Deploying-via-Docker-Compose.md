@@ -33,6 +33,8 @@ This container hosts a PostgreSQL database used for storing app data. If you hav
 | POSTGRES_PASSWORD | The user password. This should match the variable of the same name under the budget-board-server container.                                                                           |
 | POSTGRES_DATABASE | The PostgreSQL database name. This should match `POSTGRES_DB` in the budget-board-server container.                                                                                   |
 
+### Docker Tags
+
 ### Deploy
 
 Deploy the app by running the following command:
