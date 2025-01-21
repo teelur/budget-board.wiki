@@ -13,7 +13,7 @@ This container runs the back-end API of the app.
 
 | Option                | Details                                                                                                                                                                                    |
 | --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| POSTGRES_HOST         | The host for the PostgreSQL database. You shouldn't need to edit this unless you are hosting your own PostgreSQL database.                                                                   |
+| POSTGRES_HOST         | The host for the PostgreSQL database. You shouldn't need to edit this unless you are hosting your own PostgreSQL database.                                                                 |
 | POSTGRES_DATABASE     | The PostgreSQL database name. This should match the variable `POSTGRES_DB` under the budget-board-db container.                                                                            |
 | POSTGRES_USER         | The PostgreSQL database user that budget board will use to connect to and interact with the database. This should match the variable of the same name under the budget-board-db container. |
 | POSTGRES_PASSWORD     | The user password. This should match the variable of the same name under the budget-board-db container.                                                                                    |
@@ -34,6 +34,37 @@ This container hosts a PostgreSQL database used for storing app data. If you hav
 | POSTGRES_DATABASE | The PostgreSQL database name. This should match `POSTGRES_DB` in the budget-board-server container.                                                                                   |
 
 ### Docker Tags
+
+<table>
+  <thead>
+    <tr>
+      <td>Tag(s)</td>
+      <td>Description </td>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>release</td>
+      <td>Latest released build.</td>
+    </tr>
+    <tr>
+      <td>latest</td>
+      <td>Latest CI build. Unstable.</td>
+    </tr>
+    <tr>
+      <td>vX</td>
+      <td>Latest release of major version X</td>
+    </tr>
+    <tr>
+      <td>vX.Y</td>
+      <td>Latest release of major version X and minor version Y</td>
+    </tr>
+    <tr>
+      <td>vX.Y.Z</td>
+      <td>Latest release of major version X, minor version Y, and patch version Z</td>
+    </tr>
+  </tbody>
+</table>
 
 ### Deploy
 
