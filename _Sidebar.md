@@ -3,6 +3,7 @@
 ## Configuration
 
 - [Deploying via Docker Compose](https://github.com/tshea113/budget-board/wiki/Deploying-via-Docker-Compose)
+- [Configuring the Email Sender](https://github.com/tshea113/budget-board/wiki/Configuring-the-Email-Sender)
 
 ## Usage
 
