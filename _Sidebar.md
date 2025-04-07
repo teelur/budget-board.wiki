@@ -11,3 +11,4 @@
 - [Linking SimpleFIN](https://github.com/tshea113/budget-board/wiki/Linking-SimpleFIN)
 - [Categorizing](https://github.com/tshea113/budget-board/wiki/Categorizing)
 - [Accounts Configuration](https://github.com/tshea113/budget-board/wiki/Accounts-Configuration)
+- [Manually Adding Data](https://github.com/tshea113/budget-board/wiki/Manually-Adding-Data)
