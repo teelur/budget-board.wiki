@@ -59,6 +59,8 @@ Include Income/Expenses Column allows you to specify a column and value that is 
 - Transactions designated as income import the amount as-is.
 - Transactions designated as expenses invert the sign on the amount.
 
+Filter duplicates will filter out any imported transactions that match all of the selected fields on existing transactions.
+
 ### Note about balances
 
 Manually created transactions will automatically update the balance of the account. Updating or deleting the transactions will update all relevant balances.
